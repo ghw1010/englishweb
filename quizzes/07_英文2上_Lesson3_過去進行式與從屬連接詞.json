@@ -1,0 +1,666 @@
+{
+  "subject": "english",
+  "unitTitle": "國中英語二上 Lesson 3〈過去進行式、從屬連接詞與時間逆讀法〉",
+  "questions": [
+    {
+      "id": 1,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "「過去進行式」用來表示過去某一個特定時間點正在進行或持續的動作，句型為主詞加上 was 或 were，再加上動詞的現在分詞（V-ing）。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "回想過去進行式的使用時機與基本動詞結構。",
+      "hint2": "第一、三人稱單數主詞配 was，複數或 you 配 were，後面皆接 V-ing。",
+      "explanation": "正確（O）。過去進行式表示過去某特定時間點正在進行或持續的動作，結構為「was/were + V-ing」。（講義 P.24）"
+    },
+    {
+      "id": 2,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "像 get up（起床）、go to bed（上床睡覺）這類表示瞬間完成的動作，也可以用來造過去進行式的句子，例如 I was getting up at seven yesterday morning.。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "思考「瞬間動作」是否具有持續進行一段時間的特性。",
+      "hint2": "講義特別提醒：get up、go to bed 等瞬間動詞通常不用於進行式。",
+      "explanation": "錯誤（X）。若為瞬間動作（如 get up、go to bed 等），不可使用過去進行式，應使用過去簡單式。（講義 P.24）"
+    },
+    {
+      "id": 3,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "在過去進行式的否定疑問句中，若 not 沒有與 was 或 were 縮寫，則 not 必須放在主詞後面，例如：Were you not sleeping at that time?。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "比較「Weren't you sleeping...?」與「Were you not sleeping...?」的詞序差異。",
+      "hint2": "not 只有在與 was/were 縮寫時，才能一起放在句首。",
+      "explanation": "正確（O）。否定疑問句中，not 須與 was/were 縮寫才能放在句首（Weren't you...）；若沒有縮寫，not 須放在主詞後面（Were you not...）。（講義 P.25）"
+    },
+    {
+      "id": 4,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "由從屬連接詞 when 或 while 引導的從屬子句（例如：When I was seven years old.），本身意思已經完整，可以單獨成句存在。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "想想看只說「當我七歲的時候。」這句話有沒有講完？",
+      "hint2": "從屬子句必須搭配主要子句，才能構成意思完整的句子。",
+      "explanation": "錯誤（X）。when / while 引導的從屬子句不可單獨存在，須搭配主要子句，才能形成意思完整的一個句子（例：When I was seven years old, I started to play chess.）。（講義 P.26）"
+    },
+    {
+      "id": 5,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "當 when、while、before 或 after 引導的從屬子句放在句首時，須用逗點（,）隔開後面的主要子句；若放在句中，則不需要加逗點。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "觀察課本表格中「從屬子句在句首」與「從屬子句在句中」的標點符號差異。",
+      "hint2": "從屬子句在前面時需要逗點隔開，主要子句在前面時直接接連接詞即可。",
+      "explanation": "正確（O）。從屬子句放句首時須加逗點隔開主要子句；放句中時不需加逗點。（講義 P.26–27）"
+    },
+    {
+      "id": 6,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "當前後兩個句子的動作都是「瞬間或短暫動作」時（例如：我回到家時，就開始下雨），連接詞要用 when，且兩個動詞都用簡單式。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "比較 when 與 while 的用法差異，誰可以搭配瞬間動作？",
+      "hint2": "while 通常接持續一段時間的動作；兩個瞬間動作同時或緊接發生時要用 when。",
+      "explanation": "正確（O）。前後兩個動作都是瞬間或短暫動作時，連接詞須用 when，動詞用簡單式（例：It started to rain when I got home.）。（講義 P.26）"
+    },
+    {
+      "id": 7,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "若要表達「未來的事件」，before 或 after 引導的從屬子句與主要子句都必須使用未來式（will + V），例如：Kelly will see her bike after she will get home.。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "回想表示未來事件時，時間副詞子句（before / after / when）的時態規則。",
+      "hint2": "在時間從屬子句中，要用「現在簡單式」代替未來式。",
+      "explanation": "錯誤（X）。表示未來事件時，before / after 引導的從屬子句須用「現在簡單式」，主要子句才用未來式或祈使句（正確為：Kelly will see her new bike after she gets home from school.）。（講義 P.27）"
+    },
+    {
+      "id": 8,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "before 與 after 除了作從屬連接詞加子句之外，也可以當介系詞後面加 V-ing；但前提是「主要子句與從屬子句的主詞必須相同」。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "檢視例句：Jacky can't watch TV before he finishes his homework. = Jacky can't watch TV before finishing his homework.",
+      "hint2": "改寫為 before + V-ing 時會省略主詞，因此前後主詞必須一致才不會造成語意混淆。",
+      "explanation": "正確（O）。before / after 作介系詞接名詞或 V-ing 時，須注意主要子句與從屬子句的主詞相同才可如此使用。（講義 P.27）"
+    },
+    {
+      "id": 9,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "英語時間的「逆讀法」要先讀「分」，再報「時」：1～30 分用介系詞 past 或 after；31～59 分則用介系詞 to（代表距離下一個整點還差幾分鐘）。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "對照「10:05 → five past/after ten」與「10:55 → five to eleven」的規則。",
+      "hint2": "前 30 分鐘表示「過了幾分」，後 30 分鐘表示「到下個整點還差幾分」。",
+      "explanation": "正確（O）。時間逆讀法先分後時，1–30 分用 past/after，31–59 分用 to 搭配「時 + 1」。（講義 P.28）"
+    },
+    {
+      "id": 10,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "在時間逆讀法中，a quarter 表示「半小時（30 分）」，half 表示「一刻鐘（15 分）」。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "quarter 原意是「四分之一」，一小時 60 分鐘的四分之一是多少分鐘？",
+      "hint2": "half 是「一半」，一小時的一半才是 30 分鐘。",
+      "explanation": "錯誤（X）。正好相反：a quarter 表示「一刻鐘」即 15 分，half 表示「半小時」即 30 分。（講義 P.28）"
+    },
+    {
+      "id": 11,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Michael ______ his car in the garage at ten this morning.",
+      "options": [
+        "cleans",
+        "cleaned",
+        "is cleaning",
+        "was cleaning"
+      ],
+      "answerIndex": 3,
+      "hint1": "先找出句尾的時間副詞「at ten this morning（今天早上十點整）」。",
+      "hint2": "「過去某一個特定時間點」正在進行的動作，應使用過去進行式。",
+      "explanation": "答案為 was cleaning。時間副詞 at ten this morning 表示過去特定時間點，動作正在進行須用過去進行式（was + V-ing）。（講義 P.24、P.28）"
+    },
+    {
+      "id": 12,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Andy: ______ you jogging in the park at 6:30 this morning?\nDavid: Yes, I ______.",
+      "options": [
+        "Are; am",
+        "Did; did",
+        "Were; was",
+        "Was; were"
+      ],
+      "answerIndex": 2,
+      "hint1": "觀察問句中的動詞 jogging（V-ing）以及時間點 at 6:30 this morning。",
+      "hint2": "問句主詞是 you，簡答主詞是 I，過去進行式 be 動詞要配合主詞變化。",
+      "explanation": "答案為 Were; was。問句主詞為 you 用 Were；簡答主詞變為 I，故用 was（Yes, I was.）。（講義 P.25）"
+    },
+    {
+      "id": 13,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Elle: What ______ your sister ______ at eight last night?\nKelly: She was studying for her test.",
+      "options": [
+        "was; doing",
+        "were; doing",
+        "did; do",
+        "is; doing"
+      ],
+      "answerIndex": 0,
+      "hint1": "答句為「She was studying...」，可推知問句也是過去進行式的 Wh- 問句。",
+      "hint2": "your sister 是第三人稱單數主詞，過去式 be 動詞應選單數形式。",
+      "explanation": "答案為 was; doing。主詞 your sister 為單數，過去進行式 Wh- 問句結構為「What was + 主詞 + doing + 過去特定時間?」。（講義 P.24–25）"
+    },
+    {
+      "id": 14,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "下列哪一個疑問句的文法結構完全正確？",
+      "options": [
+        "Not were you sleeping at that time?",
+        "Were not you sleeping at that time?",
+        "Weren't you sleeping at that time?",
+        "You weren't sleeping at that time?"
+      ],
+      "answerIndex": 2,
+      "hint1": "檢查否定疑問句中 not 的擺放位置與縮寫規定。",
+      "hint2": "not 必須與 were 縮寫成 Weren't 才能放在句首；若不縮寫，則須放在主詞 you 後面（Were you not...）。",
+      "explanation": "答案為 Weren't you sleeping at that time?。否定疑問句中，not 須與 was/were 縮寫才能放在句首；未縮寫時則為 Were you not sleeping at that time?。（講義 P.25）"
+    },
+    {
+      "id": 15,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Jeremy was ______ the TV news when his wife arrived home.",
+      "options": [
+        "watch",
+        "watched",
+        "watches",
+        "watching"
+      ],
+      "answerIndex": 3,
+      "hint1": "主詞 Jeremy 後面已經出現了過去式 be 動詞 was。",
+      "hint2": "表達妻子到家那一刻正在進行的動作，was 後應接 V-ing 形成過去進行式。",
+      "explanation": "答案為 watching。was + V-ing 構成過去進行式，表示妻子回家時 Jeremy 正在看新聞。（講義 P.24、P.29）"
+    },
+    {
+      "id": 16,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "When Kelly ______ to the bus stop, the bus was leaving.",
+      "options": [
+        "get",
+        "got",
+        "gets",
+        "was getting"
+      ],
+      "answerIndex": 1,
+      "hint1": "主要子句是「the bus was leaving（過去進行式）」，表示時間背景為過去。",
+      "hint2": "「到達公車站」屬於瞬間動作，在過去時間背景中應使用過去簡單式。",
+      "explanation": "答案為 got。前後時態須一致為過去式，且「到達（get to）」為瞬間動作，故用過去簡單式 got。（講義 P.26、P.28）"
+    },
+    {
+      "id": 17,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "When I got up this morning, it ______ heavily outside.",
+      "options": [
+        "rains",
+        "rained",
+        "is raining",
+        "was raining"
+      ],
+      "answerIndex": 3,
+      "hint1": "「When I got up this morning」點出過去時間（今早我起床那一刻）。",
+      "hint2": "起床那一瞬間外面正在下大雨（持續中的動作），應使用過去進行式。",
+      "explanation": "答案為 was raining。got up 為過去瞬間動作，當時外面正持續下大雨，故主要子句使用過去進行式 was raining。（講義 P.26、P.29）"
+    },
+    {
+      "id": 18,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Mrs. Lee usually listens to music ______ she is cooking.",
+      "options": [
+        "while",
+        "so",
+        "but",
+        "because"
+      ],
+      "answerIndex": 0,
+      "hint1": "判斷前後兩個動作的關係：聽音樂與正在煮飯是「同時發生」。",
+      "hint2": "表示「當……的時候」且後接進行式動作，常使用從屬連接詞 while。",
+      "explanation": "答案為 while。while 表示「當……的時候」，連接兩個同時進行的動作（邊煮飯邊聽音樂）。（講義 P.26、P.29）"
+    },
+    {
+      "id": 19,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Taylor and Fred fell into a hole while they ______ a selfie.",
+      "options": [
+        "take",
+        "takes",
+        "are taking",
+        "were taking"
+      ],
+      "answerIndex": 3,
+      "hint1": "先看主要子句動詞 fell（fall 的過去式），確認整個事件發生在過去。",
+      "hint2": "while 後面常搭配當時正在進行的動作，時態須與主要子句一致。",
+      "explanation": "答案為 were taking。主要子句 fell 為過去式，while 子句描述當時正持續進行的動作，故用過去進行式 were taking。（講義 P.26、P.29）"
+    },
+    {
+      "id": 20,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "______ Mrs. Hsu showed up at the door, all the students inside the classroom became quiet right away.",
+      "options": [
+        "So",
+        "When",
+        "After",
+        "Before"
+      ],
+      "answerIndex": 1,
+      "hint1": "語意為「當徐老師出現在門口時，教室裡的學生立刻安靜下來」。",
+      "hint2": "前後皆為瞬間／短暫動作（出現、立刻安靜），表示「當……時」要用 when。",
+      "explanation": "答案為 When。兩個瞬間動作同時或緊接發生，應用從屬連接詞 When 連接兩個過去簡單式子句。（講義 P.26、P.29）"
+    },
+    {
+      "id": 21,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Lisa always eats breakfast before ______ to school.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "she go"
+      ],
+      "answerIndex": 2,
+      "hint1": "主要子句主詞是 Lisa，若直接省略主詞，before 在此當作「介系詞」。",
+      "hint2": "介系詞 before 後面若接動詞，必須使用動名詞（V-ing）形式。",
+      "explanation": "答案為 going。主要子句與從屬子句主詞皆為 Lisa，before 可作介系詞使用，後面須接 V-ing（going）。若保留主詞則應為 she goes。（講義 P.27、P.29）"
+    },
+    {
+      "id": 22,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Paul read the newspaper before he ______ to work yesterday.",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "was going"
+      ],
+      "answerIndex": 2,
+      "hint1": "先確認時間副詞為 yesterday（昨天），且 read 在此為過去式（發音為 /rɛd/）。",
+      "hint2": "前後子句時態須一致，去上班為過去事實的瞬間動作，使用過去簡單式。",
+      "explanation": "答案為 went。時間為 yesterday，從屬子句與主要子句時態須一致為過去簡單式，go 的過去式為 went。（講義 P.27、P.29）"
+    },
+    {
+      "id": 23,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "When Michelle ______ home tonight, please give this gift to her.",
+      "options": [
+        "get",
+        "gets",
+        "is getting",
+        "will get"
+      ],
+      "answerIndex": 1,
+      "hint1": "主要子句「please give...」是祈使句，時間是 tonight（今晚，尚未發生）。",
+      "hint2": "表示未來事件時，when / before / after 引導的從屬子句要用「現在簡單式」代替未來式。",
+      "explanation": "答案為 gets。表未來事件時，時間從屬子句須用現在簡單式，主詞 Michelle 為第三人稱單數，故選 gets。（講義 P.27、P.29）"
+    },
+    {
+      "id": 24,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Check your homework carefully ______ you hand it in to your teacher.",
+      "options": [
+        "when",
+        "after",
+        "before",
+        "because"
+      ],
+      "answerIndex": 2,
+      "hint1": "先釐清「檢查作業（check）」與「交作業（hand in）」的先後順序。",
+      "hint2": "應該在「交作業之前」仔細檢查作業。",
+      "explanation": "答案為 before。依句意「在把作業交給老師『之前』仔細檢查」，故選 before。（講義 P.27、P.29）"
+    },
+    {
+      "id": 25,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "以「時間逆讀法」表達 9:45，下列哪一種說法正確？",
+      "options": [
+        "a quarter after nine",
+        "a quarter past nine",
+        "a quarter to nine",
+        "a quarter to ten"
+      ],
+      "answerIndex": 3,
+      "hint1": "45 分屬於「後三十分鐘（31–59 分）」，介系詞要用 to。",
+      "hint2": "9:45 距離下一個整點「十點（ten）」還差一刻鐘（15 分，a quarter）。",
+      "explanation": "答案為 a quarter to ten。後三十分鐘（31–59 分）用「(60 − 分) + to + (時 + 1)」，9:45 距離 10 點差 15 分，即 a quarter to ten。（講義 P.28）"
+    },
+    {
+      "id": 26,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "It's ten o'clock, and the movie starts at ______. Let's not be late!",
+      "options": [
+        "a quarter after ten",
+        "a quarter to ten",
+        "five to ten",
+        "half past nine"
+      ],
+      "answerIndex": 0,
+      "hint1": "說話者說現在已經「十點整（ten o'clock）」，並提醒「不要遲到了」。",
+      "hint2": "電影開演時間必須在十點之後，才是還沒遲到但快來不及的時間。",
+      "explanation": "答案為 a quarter after ten（10:15）。十點整時提醒別遲到，表示電影在十點之後開演；其餘選項皆為十點前（9:45、9:55、9:30）。（講義 P.28–29）"
+    },
+    {
+      "id": 27,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Eric: ______ you ______ a bath at that time?\nClark: No, I was making dinner in the kitchen then.",
+      "options": [
+        "Do; take",
+        "Did; take",
+        "Are; taking",
+        "Were; taking"
+      ],
+      "answerIndex": 3,
+      "hint1": "注意兩句的時間副詞「at that time」與「then」（那時候），以及答句為過去進行式。",
+      "hint2": "問句詢問過去那個時間點是否正在洗澡，應使用過去進行式。",
+      "explanation": "答案為 Were; taking。at that time 與 then 指過去特定時間點，詢問當時是否正在進行動作須用過去進行式「Were you taking...」。（講義 P.25、P.29）"
+    },
+    {
+      "id": 28,
+      "questionType": "mc",
+      "type": "素養",
+      "passage": "",
+      "question": "John: What ______ you ______ when Mr. Chen called your name? He was so angry.\nTed: I was drawing pictures in my book.",
+      "options": [
+        "do; do",
+        "did; do",
+        "are; doing",
+        "were; doing"
+      ],
+      "answerIndex": 3,
+      "hint1": "Ted 回答「I was drawing pictures...」，可知當時正在做某件事。",
+      "hint2": "when Mr. Chen called your name 是過去時間點，詢問當時正在做什麼用過去進行式。",
+      "explanation": "答案為 were; doing。Mr. Chen 叫名字的過去那一刻，John 詢問 Ted 當時正在做什麼，且答句為過去進行式，故問句為 What were you doing...。（講義 P.24、P.29）"
+    },
+    {
+      "id": 29,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【對話閱讀】\nAndy: Hi, Kelly. I called you at eight last night, but nobody answered.\nKelly: Oh, sorry! I was taking a shower at that time. What did you want to tell me?\nAndy: I wanted to ask you about our English homework. What were you doing after taking a shower?\nKelly: I was studying for the math test until ten. Then I went to bed at ten thirty.",
+      "question": "根據對話內容，昨晚八點 Andy 打電話給 Kelly 時，Kelly 正在做什麼？",
+      "options": [
+        "正在洗澡",
+        "正在寫英文作業",
+        "正在準備數學考試",
+        "已經上床睡覺了"
+      ],
+      "answerIndex": 0,
+      "hint1": "從對話第二句 Kelly 的回答中尋找「at that time」對應的動作。",
+      "hint2": "Kelly 說：I was taking a shower at that time.。",
+      "explanation": "答案為「正在洗澡」。Kelly 明確回答昨晚八點當時（at that time）她正在洗澡（taking a shower）。（講義 P.24–25）"
+    },
+    {
+      "id": 30,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【對話閱讀】\nAndy: Hi, Kelly. I called you at eight last night, but nobody answered.\nKelly: Oh, sorry! I was taking a shower at that time. What did you want to tell me?\nAndy: I wanted to ask you about our English homework. What were you doing after taking a shower?\nKelly: I was studying for the math test until ten. Then I went to bed at ten thirty.",
+      "question": "對話中 Andy 問「What were you doing after taking a shower?」，此處 after 後面接 taking 的文法原因是什麼？",
+      "options": [
+        "after 在此當介系詞，且前後主詞相同（都是 you）",
+        "after 後面任何情況下都只能接 V-ing",
+        "taking 在這裡是過去進行式的動詞",
+        "因為句尾沒有時間副詞，所以要改為 V-ing"
+      ],
+      "answerIndex": 0,
+      "hint1": "複習「before / after 作介系詞使用」的條件限制。",
+      "hint2": "當主要子句與從屬子句主詞相同時，可省略從屬子句主詞並將動詞改為 V-ing。",
+      "explanation": "答案為「after 在此當介系詞，且前後主詞相同（都是 you）」。原本應為 after you took a shower，因前後主詞皆為 you，故可用介系詞 after + V-ing。（講義 P.27）"
+    },
+    {
+      "id": 31,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【對話閱讀】\nAndy: Hi, Kelly. I called you at eight last night, but nobody answered.\nKelly: Oh, sorry! I was taking a shower at that time. What did you want to tell me?\nAndy: I wanted to ask you about our English homework. What were you doing after taking a shower?\nKelly: I was studying for the math test until ten. Then I went to bed at ten thirty.",
+      "question": "Kelly 最後一句「I went to bed at ten thirty.」為什麼用 went 而不是 was going？",
+      "options": [
+        "因為 go to bed 是瞬間動作，不可使用過去進行式",
+        "因為 at ten thirty 不能搭配進行式使用",
+        "因為主詞是 I，不能搭配 was",
+        "因為前面已經用過 went，不能重複使用進行式"
+      ],
+      "answerIndex": 0,
+      "hint1": "回想講義「過去進行式重點說明」第 3 點提到的瞬間動詞。",
+      "hint2": "get up、go to bed 這類動作一完成就結束，無法持續進行。",
+      "explanation": "答案為「因為 go to bed 是瞬間動作，不可使用過去進行式」。講義說明瞬間動作如 get up、go to bed 等不可用過去進行式。（講義 P.24）"
+    },
+    {
+      "id": 32,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【短文閱讀】\nFrank has good habits on school days. He always gets up at 6:30. He eats breakfast at 6:45, and then he goes to school at 7:00. Next week, Frank will join a school basketball camp. He will feel very happy after he gets his new basketball shoes tomorrow!",
+      "question": "根據短文，下列哪一個句子正確合併了 Frank 吃早餐與上學的順序？",
+      "options": [
+        "Frank goes to school after he eats breakfast.",
+        "Frank eats breakfast after he goes to school.",
+        "After Frank goes to school, he eats breakfast.",
+        "Frank goes to school before he eats breakfast."
+      ],
+      "answerIndex": 0,
+      "hint1": "先確認時間順序：6:45 吃早餐（先），7:00 上學（後）。",
+      "hint2": "「after + 先發生的事」或「後發生的事 + after + 先發生的事」。",
+      "explanation": "答案為 Frank goes to school after he eats breakfast.。6:45 先吃早餐，7:00 才去上學，因此是在吃完早餐「之後（after）」去上學。（講義 P.27–28）"
+    },
+    {
+      "id": 33,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【短文閱讀】\nFrank has good habits on school days. He always gets up at 6:30. He eats breakfast at 6:45, and then he goes to school at 7:00. Next week, Frank will join a school basketball camp. He will feel very happy after he gets his new basketball shoes tomorrow!",
+      "question": "短文最後一句「He will feel very happy after he gets his new basketball shoes tomorrow!」中，明明時間是 tomorrow（明天），為什麼 gets 卻用現在簡單式？",
+      "options": [
+        "因為表達未來事件時，after 引導的從屬子句須用現在簡單式",
+        "因為 tomorrow 在英文裡只能搭配現在簡單式",
+        "因為主詞 Frank 是現在正在穿新球鞋",
+        "因為主要子句用了 will feel，從屬子句就一定要改成過去式"
+      ],
+      "answerIndex": 0,
+      "hint1": "檢查講義 P.27 關於 before / after 表達未來事件的時態規則。",
+      "hint2": "主要子句用未來式（will feel），時間從屬子句用現在簡單式代替未來式。",
+      "explanation": "答案為「因為表達未來事件時，after 引導的從屬子句須用現在簡單式」。表未來事件時，before/after 子句用現在簡單式，主要子句用未來式或祈使句。（講義 P.27）"
+    },
+    {
+      "id": 34,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【短文閱讀】\nFrank has good habits on school days. He always gets up at 6:30. He eats breakfast at 6:45, and then he goes to school at 7:00. Next week, Frank will join a school basketball camp. He will feel very happy after he gets his new basketball shoes tomorrow!",
+      "question": "若將「He always eats breakfast before he goes to school.」改寫為介系詞用法，下列何者正確？",
+      "options": [
+        "He always eats breakfast before going to school.",
+        "He always eats breakfast before go to school.",
+        "Before eat breakfast, he goes to school.",
+        "He always eats breakfast before he going to school."
+      ],
+      "answerIndex": 0,
+      "hint1": "主要子句與從屬子句主詞都是 He，可以省略子句主詞 he 並改變動詞型態。",
+      "hint2": "介系詞 before 後面要接 V-ing，且不能再保留主詞 he。",
+      "explanation": "答案為 He always eats breakfast before going to school.。前後主詞相同時，可省略 he 並將動詞改為動名詞 going。（講義 P.27）"
+    },
+    {
+      "id": 35,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【生活時刻表】\nSara 昨晚的行程紀錄如下：\n• 5:58 PM：從學校搭公車回家\n• 7:10 PM：正在客廳看電視\n• 8:05 PM：正在廚房洗碗\n• 11:45 PM：準備睡覺",
+      "question": "依照時間的「逆讀法」，5:58 PM 應該怎麼用英文表達？",
+      "options": [
+        "two to six",
+        "two after five",
+        "fifty-eight past five",
+        "two past six"
+      ],
+      "answerIndex": 0,
+      "hint1": "58 分在「31–59 分」範圍內，要用介系詞 to。",
+      "hint2": "5:58 距離 6 點還差 2 分鐘（two），下一個整點為 6（six）。",
+      "explanation": "答案為 two to six。後三十分鐘用「(60 − 58) + to + (5 + 1)」，即 two to six。（講義 P.28）"
+    },
+    {
+      "id": 36,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【生活時刻表】\nSara 昨晚的行程紀錄如下：\n• 5:58 PM：從學校搭公車回家\n• 7:10 PM：正在客廳看電視\n• 8:05 PM：正在廚房洗碗\n• 11:45 PM：準備睡覺",
+      "question": "根據時刻表，若有人問「What was Sara doing at five past eight last night?」，正確答案為何？",
+      "options": [
+        "She was washing the dishes in the kitchen.",
+        "She was watching TV in the living room.",
+        "She was taking a bus home.",
+        "She was getting ready for bed."
+      ],
+      "answerIndex": 0,
+      "hint1": "先把逆讀法「five past eight」還原成數字時間。",
+      "hint2": "five past eight 是「八點過五分」，即 8:05。",
+      "explanation": "答案為 She was washing the dishes in the kitchen.。five past eight 即 8:05，對應時刻表為「正在廚房洗碗」。（講義 P.28）"
+    },
+    {
+      "id": 37,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【生活時刻表】\nSara 昨晚的行程紀錄如下：\n• 5:58 PM：從學校搭公車回家\n• 7:10 PM：正在客廳看電視\n• 8:05 PM：正在廚房洗碗\n• 11:45 PM：準備睡覺",
+      "question": "時刻表中的 7:10 PM 與 11:45 PM，用逆讀法依序應如何表示？",
+      "options": [
+        "ten after seven；a quarter to twelve",
+        "ten to seven；a quarter after eleven",
+        "ten past eight；a quarter to eleven",
+        "ten after seven；half past eleven"
+      ],
+      "answerIndex": 0,
+      "hint1": "7:10 的 10 分屬於前 30 分鐘，用 past/after；11:45 的 45 分屬於後 30 分鐘，用 to。",
+      "hint2": "11:45 距離 12 點（twelve）還差 15 分鐘（a quarter）。",
+      "explanation": "答案為 ten after seven；a quarter to twelve。7:10 為 ten after/past seven；11:45 距離 12 點差一刻鐘，為 a quarter to twelve。（講義 P.28）"
+    },
+    {
+      "id": 38,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【情境克漏字】\nYesterday afternoon, David __(38)__ in his room when his dad went into the room. His dad brought some snacks for him. __(39)__ David ate the snacks, he thanked his dad. Outside the house, it started to rain __(40)__ Mom got home at 5:30.",
+      "question": "空格 (38) 應該填入下列哪一個選項，最符合文意與時態？",
+      "options": [
+        "was studying",
+        "studies",
+        "is studying",
+        "will study"
+      ],
+      "answerIndex": 0,
+      "hint1": "時間是 Yesterday afternoon，且後句為「when his dad went into the room」。",
+      "hint2": "爸爸走進房間那一刻，David 正在房間裡讀書（過去持續中的動作）。",
+      "explanation": "答案為 was studying。過去時間點「爸爸進房間時」，David 正在讀書，須使用過去進行式 was studying。（講義 P.26）"
+    },
+    {
+      "id": 39,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【情境克漏字】\nYesterday afternoon, David __(38)__ in his room when his dad went into the room. His dad brought some snacks for him. __(39)__ David ate the snacks, he thanked his dad. Outside the house, it started to rain __(40)__ Mom got home at 5:30.",
+      "question": "空格 (39) 應填入哪一個連接詞，且注意句首的標點與語意？",
+      "options": [
+        "After",
+        "Before",
+        "So",
+        "But"
+      ],
+      "answerIndex": 0,
+      "hint1": "後面是兩個逗點隔開的子句，句意為「在 David 吃完點心『之後』，他向爸爸道謝」。",
+      "hint2": "先吃點心、之後道謝，且放句首帶領時間從屬子句。",
+      "explanation": "答案為 After。從屬連接詞 After 放句首，後接逗點隔開主要子句，語意為「在 David 吃完點心後，他向爸爸道謝」。（講義 P.27）"
+    },
+    {
+      "id": 40,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【情境克漏字】\nYesterday afternoon, David __(38)__ in his room when his dad went into the room. His dad brought some snacks for him. __(39)__ David ate the snacks, he thanked his dad. Outside the house, it started to rain __(40)__ Mom got home at 5:30.",
+      "question": "空格 (40) 前後的動作「started to rain（開始下雨）」與「got home（回到家）」都是瞬間／短暫動作，應填入哪一個連接詞？",
+      "options": [
+        "when",
+        "while",
+        "before not",
+        "so"
+      ],
+      "answerIndex": 0,
+      "hint1": "複習講義 P.26 注意事項：兩個瞬間或短暫動作同時發生時該用哪個連接詞？",
+      "hint2": "while 通常搭配進行式或較長時間的動作；兩個瞬間動作皆為簡單式時要用 when。",
+      "explanation": "答案為 when。前後兩個子句的動作（started to rain 與 got home）皆為瞬間或短暫動作且用簡單式，連接詞須用 when。（講義 P.26）"
+    }
+  ]
+}

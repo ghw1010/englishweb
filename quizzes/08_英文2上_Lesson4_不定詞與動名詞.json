@@ -1,0 +1,666 @@
+{
+  "subject": "english",
+  "unitTitle": "國中英語二上 Lesson 4〈不定詞、動名詞與 It 虛主詞〉",
+  "questions": [
+    {
+      "id": 1,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "want、plan、decide、need、hope／wish 這類動詞後面若要接另一個動作當受詞，通常須使用「不定詞（to V）」，例如：Jack plans to take a working holiday.。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "回想講義 P.30 表格「需接不定詞作受詞的動詞」。",
+      "hint2": "choose、decide、learn、need、plan、prepare、wait、want、wish 後面接 to V。",
+      "explanation": "正確（O）。decide、plan、need、want、wish 等動詞須接不定詞（to V）作受詞。（講義 P.30）"
+    },
+    {
+      "id": 2,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "不定詞（to V）的否定形式是在不定詞後面加上 not，例如：Rita decided to not go to the party. 是唯一標準寫法。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "檢查講義 P.30 重點說明第 1 點的例句：Rita decided ______ to the party.。",
+      "hint2": "否定詞 not 應該放在 to 的前面還是後面？",
+      "explanation": "錯誤（X）。不定詞的否定形式只需要在不定詞「前面」加上 not 即可，正確為 Rita decided not to go to the party.。（講義 P.30）"
+    },
+    {
+      "id": 3,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "enjoy、finish、practice、keep、give up 與介系詞（如 be good at、how about）後面的動詞，一律要使用動名詞（V-ing）。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "對照講義 P.31「需接動名詞（V-ing）作受詞的動詞或片語」與重點說明第 2 點。",
+      "hint2": "enjoy、finish、practice、keep、give up、be busy、can't help 以及介系詞後皆接 V-ing。",
+      "explanation": "正確（O）。enjoy、finish、practice、keep、give up 等動詞或片語以及介系詞（at、about 等）後面的動詞，一律用動名詞 V-ing。（講義 P.31）"
+    },
+    {
+      "id": 4,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "like、love、hate、begin、start 這幾個動詞，後面可以接不定詞（to V）也可以接動名詞（V-ing），而且兩者意思相同。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "例句：Linda likes to sing. = Linda likes singing.。",
+      "hint2": "這類動詞表達「喜好」或「開始」，接 to V 或 V-ing 意思相同。",
+      "explanation": "正確（O）。like、love、hate、begin、start 後可接 to V 或 V-ing 當受詞，且意思相同。（講義 P.31）"
+    },
+    {
+      "id": 5,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "forget + to V 表示「忘了曾經做過某事（已經做過）」；forget + V-ing 則表示「忘了要去某事（還沒做）」。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "比較兩句：Henry forgot to mail the letter. 與 Rose forgot watching that show before.。",
+      "hint2": "誰是「還沒做」、誰是「已經做過」？題幹把兩者寫反了嗎？",
+      "explanation": "錯誤（X）。正好相反：forget + to V 表示「忘了去做（未做）」；forget + V-ing 才表示「忘了做過（有做）」。（講義 P.32）"
+    },
+    {
+      "id": 6,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "當「物品」當主詞搭配 need 時（如 Betty's car needs washing.），動詞 need 後面要接 V-ing，表示「需要被做（被清洗）」。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "對照「人 + need + to V」與「物 + need + V-ing」的句型。",
+      "hint2": "車子自己不會洗自己，而是「需要被洗」，此時 need 後接 V-ing（= to be washed）。",
+      "explanation": "正確（O）。「人 + need + to V」表需要去做；「物 + need + V-ing」表需要被做（如 Betty's car needs washing.）。（講義 P.32）"
+    },
+    {
+      "id": 7,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "stop + V-ing 表示「停下原本正在做的事，去做另一件事」；例如 Stop fighting! 意思是「停下來去打架」。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "想想老師說「Stop fighting! You need to be nice to each other.」是什麼意思。",
+      "hint2": "stop + V-ing 是「停止做（正在做的事）」；stop + to V 才是「停下來去做（另一件事）」。",
+      "explanation": "錯誤（X）。stop + V-ing 表示「停止做（正在做的事）」，故 Stop fighting! 是「停止打架！」；stop + to V 才是「停下來去做（另一件事）」。（講義 P.32）"
+    },
+    {
+      "id": 8,
+      "questionType": "tf",
+      "type": "基礎",
+      "passage": "",
+      "question": "單一個動名詞片語當主詞時（例如 Making cards），視為第三人稱單數，應搭配單數動詞（如 is 或 makes）。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "例句：Making cards is interesting. / Making cards makes me happy.。",
+      "hint2": "主詞是指「製作卡片這件事」，雖然 cards 是複數，但整件事視為單數。",
+      "explanation": "正確（O）。單一動名詞片語當主詞時視為「一件事（第三人稱單數）」，須搭配單數 be 動詞或單數一般動詞。（講義 P.33）"
+    },
+    {
+      "id": 9,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "當主詞是由「兩個（含）以上的動名詞」用 and 連接組成時（例如 Eating vegetables and doing exercise），整個主詞仍視為單數，後面要接 is。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 1,
+      "hint1": "思考：吃蔬菜（一件事）和做運動（另一件事），加起來共有幾件事？",
+      "hint2": "兩個以上的動名詞組成主詞時，應視為複數，搭配複數動詞。",
+      "explanation": "錯誤（X）。若主詞為兩個（含）以上的動名詞組成，則視為複數，應搭配複數動詞（如 Eating vegetables and doing exercise are good for our health.）。（講義 P.33）"
+    },
+    {
+      "id": 10,
+      "questionType": "tf",
+      "type": "應用",
+      "passage": "",
+      "question": "在 It 虛主詞句型中，當形容詞是用來表達「人的特質」（如 kind、nice、polite）時，介系詞要用 of（例如 It's nice of you to help me.），而不是 for。",
+      "options": [
+        "O（正確）",
+        "X（錯誤）"
+      ],
+      "answerIndex": 0,
+      "hint1": "區分「It is + 形容詞 + for + 人 + to V」與「It is + 形容詞 + of + 人 + to V」。",
+      "hint2": "important、difficult、convenient 等形容事件，用 for；nice、kind、polite 等形容人的品格特質，用 of。",
+      "explanation": "正確（O）。形容詞表達「人的特質」（如 kind、nice、polite）時，句型為「It is + 形容詞 + of + 人 + to V」。（講義 P.34）"
+    },
+    {
+      "id": 11,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Amy: What kind of sport do you enjoy ______?\nBryan: Basketball, of course.",
+      "options": [
+        "play",
+        "played",
+        "to play",
+        "playing"
+      ],
+      "answerIndex": 3,
+      "hint1": "注意問句中的主要動詞 enjoy。",
+      "hint2": "enjoy 後面若接動詞當受詞，必須使用動名詞（V-ing）。",
+      "explanation": "答案為 playing。enjoy 後面須接動名詞（V-ing）作受詞，故選 playing。（講義 P.31、P.35）"
+    },
+    {
+      "id": 12,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Tina: What do you want ______ in the future?\nRobert: I don't know yet.",
+      "options": [
+        "do",
+        "did",
+        "to do",
+        "doing"
+      ],
+      "answerIndex": 2,
+      "hint1": "注意問句中的主要動詞 want。",
+      "hint2": "want 屬於須接不定詞（to V）作受詞的動詞。",
+      "explanation": "答案為 to do。want 後面須接不定詞（to V）作受詞，故選 to do。（講義 P.30、P.35）"
+    },
+    {
+      "id": 13,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Mrs. Huang: Don't practice ______ the drums at night.\nWayne: Okay, Mom.",
+      "options": [
+        "playing",
+        "played",
+        "to play",
+        "practices"
+      ],
+      "answerIndex": 0,
+      "hint1": "找出主要動詞 practice（練習）。",
+      "hint2": "practice 後面接動詞當受詞時，只能接動名詞（V-ing）。",
+      "explanation": "答案為 playing。practice 後面須接動名詞（V-ing）作受詞，故選 playing。（講義 P.31、P.35）"
+    },
+    {
+      "id": 14,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Jack could leave, but he chose ______ and help.",
+      "options": [
+        "stay",
+        "stays",
+        "to stay",
+        "staying"
+      ],
+      "answerIndex": 2,
+      "hint1": "chose 是 choose（選擇）的過去式。",
+      "hint2": "choose 後面須接不定詞（to V）作受詞。",
+      "explanation": "答案為 to stay。choose（選擇）須接不定詞（to V）作受詞，故選 to stay。（講義 P.30、P.35）"
+    },
+    {
+      "id": 15,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Mr. Brown is busy ______ his car in front of the garage.",
+      "options": [
+        "washed",
+        "washes",
+        "to wash",
+        "washing"
+      ],
+      "answerIndex": 3,
+      "hint1": "注意片語「be busy...（忙於……）」。",
+      "hint2": "be busy 後面若接動詞，須使用動名詞（V-ing）。",
+      "explanation": "答案為 washing。be busy + V-ing 表示「忙於做某事」，故選 washing。（講義 P.31、P.35）"
+    },
+    {
+      "id": 16,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Zoe: How about ______ to the library together this Sunday?\nJudy: Sure.",
+      "options": [
+        "go",
+        "went",
+        "to go",
+        "going"
+      ],
+      "answerIndex": 3,
+      "hint1": "How about 的 about 是一個「介系詞」。",
+      "hint2": "介系詞後面的動詞，一律要改為動名詞（V-ing）。",
+      "explanation": "答案為 going。about 為介系詞，介系詞後接動詞一律使用動名詞 V-ing。（講義 P.31、P.36）"
+    },
+    {
+      "id": 17,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "These shoes are dirty. They need ______.",
+      "options": [
+        "wash",
+        "washing",
+        "to wash",
+        "washed"
+      ],
+      "answerIndex": 1,
+      "hint1": "先看主詞 They 指的是「These shoes（鞋子，物品）」。",
+      "hint2": "「物 + need + V-ing」表示「需要被……（被清洗）」。",
+      "explanation": "答案為 washing。主詞為物品（shoes），need 後接 V-ing 表示「需要被清洗」。（講義 P.32）"
+    },
+    {
+      "id": 18,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Stop ______ too much fast food. It's not good for your health.",
+      "options": [
+        "eat",
+        "eats",
+        "to eat",
+        "eating"
+      ],
+      "answerIndex": 3,
+      "hint1": "句意是「停止吃太多速食，這對你的健康不好」。",
+      "hint2": "「停止正在做的某事」用 stop + V-ing；「停下來去做另一件事」才用 stop + to V。",
+      "explanation": "答案為 eating。stop + V-ing 表示「停止做某事」，題意為停止吃過多速食，故選 eating。（講義 P.32、P.35）"
+    },
+    {
+      "id": 19,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Mom: Remember ______ out the garbage at 8:40 p.m.\nSon: No problem!",
+      "options": [
+        "take",
+        "took",
+        "to take",
+        "taking"
+      ],
+      "answerIndex": 2,
+      "hint1": "媽媽提醒兒子晚上八點四十分要記得去倒垃圾（事情還沒做）。",
+      "hint2": "「記得要去做（未做）」用 remember + to V；「記得做過（有做）」才用 remember + V-ing。",
+      "explanation": "答案為 to take。remember + to V 表示「記得要做（尚未做的事）」，故選 to take。（講義 P.32、P.35）"
+    },
+    {
+      "id": 20,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Don't forget ______ away the toys after you play with them.",
+      "options": [
+        "put",
+        "putting",
+        "to put",
+        "puts"
+      ],
+      "answerIndex": 2,
+      "hint1": "語意為「玩完玩具後，別忘了去把玩具收好（提醒未來還沒做的動作）」。",
+      "hint2": "「忘了去做（未做）」用 forget + to V。",
+      "explanation": "答案為 to put。forget + to V 表示「忘了要去做（尚未做）」，故選 to put。（講義 P.32）"
+    },
+    {
+      "id": 21,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "______ to foreigners in English is difficult for William.",
+      "options": [
+        "Talk",
+        "Talks",
+        "Talked",
+        "Talking"
+      ],
+      "answerIndex": 3,
+      "hint1": "空格位於句首當主詞，後面有單數 be 動詞 is。",
+      "hint2": "動詞原形不能直接當主詞，必須改成動名詞（V-ing）當主詞。",
+      "explanation": "答案為 Talking。動作當主詞時須使用動名詞（V-ing），故選 Talking。（講義 P.33、P.35）"
+    },
+    {
+      "id": 22,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "Listening to music and watching movies ______ Liz's hobbies.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "was"
+      ],
+      "answerIndex": 2,
+      "hint1": "數一數主詞有幾個動名詞片語：「Listening to music」和「watching movies」。",
+      "hint2": "兩個以上的動名詞用 and 連接當主詞時，視為複數，且後面名詞 hobbies 也是複數。",
+      "explanation": "答案為 are。主詞由兩個動名詞組成，視為複數主詞，故搭配複數 be 動詞 are。（講義 P.33、P.36）"
+    },
+    {
+      "id": 23,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Sam: ______ learning English difficult for you?\nIris: Not at all.",
+      "options": [
+        "Is",
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "answerIndex": 0,
+      "hint1": "主詞是單一動名詞片語「learning English」，且形容詞是 difficult（沒有一般動詞）。",
+      "hint2": "單一動名詞當主詞視為第三人稱單數，搭配單數 be 動詞。",
+      "explanation": "答案為 Is。learning English 為單數主詞，且句中無一般動詞而接形容詞 difficult，故疑問句句首用 Is。（講義 P.33、P.36）"
+    },
+    {
+      "id": 24,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "______ is wonderful to take a break after working for hours.",
+      "options": [
+        "It",
+        "That",
+        "They",
+        "This"
+      ],
+      "answerIndex": 0,
+      "hint1": "真正的主詞是後面的不定詞片語「to take a break...」。",
+      "hint2": "英文中只有一個代名詞可以用來當作「虛主詞」代替後面的 to V。",
+      "explanation": "答案為 It。句型「It is + 形容詞 + to V」中，須用 It 當虛主詞代替後面的不定詞片語。（講義 P.33、P.36）"
+    },
+    {
+      "id": 25,
+      "questionType": "mc",
+      "type": "基礎",
+      "passage": "",
+      "question": "Amy: Is it convenient for you ______ me move the table?\nEric: Sure.",
+      "options": [
+        "help",
+        "helps",
+        "helping",
+        "to help"
+      ],
+      "answerIndex": 3,
+      "hint1": "這是 It 虛主詞疑問句：Is it + 形容詞 + for + 人 + ______?",
+      "hint2": "虛主詞 It 所代替的真正主詞，在句尾常使用不定詞（to V）。",
+      "explanation": "答案為 to help。It 虛主詞句型為「It is + 形容詞 + for + 人 + to V」，故選 to help。（講義 P.33–34、P.36）"
+    },
+    {
+      "id": 26,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "It's great ______ swimming on hot summer days.",
+      "options": [
+        "go",
+        "goes",
+        "to go",
+        "going"
+      ],
+      "answerIndex": 2,
+      "hint1": "句首有虛主詞 It's + 形容詞（great）。",
+      "hint2": "「It is + 形容詞 + to V」中，後面真主詞標準搭配不定詞 to V（go swimming）。",
+      "explanation": "答案為 to go。「It's + 形容詞 + to V」中，真主詞用不定詞 to go（to go swimming）。（講義 P.33、P.35）"
+    },
+    {
+      "id": 27,
+      "questionType": "mc",
+      "type": "應用",
+      "passage": "",
+      "question": "______ a mask when we go out is a good way to keep us safe.",
+      "options": [
+        "Wear",
+        "Wore",
+        "Wears",
+        "Wearing"
+      ],
+      "answerIndex": 3,
+      "hint1": "找出句子的主要動詞「is」，代表前面整串「______ a mask when we go out」都是主詞。",
+      "hint2": "動作當主詞置於句首，須使用動名詞（V-ing）或不定詞（To V）。",
+      "explanation": "答案為 Wearing。動名詞片語當主詞置於句首，視為單數，搭配後面的 is。（講義 P.33、P.36）"
+    },
+    {
+      "id": 28,
+      "questionType": "mc",
+      "type": "素養",
+      "passage": "",
+      "question": "下列哪一個句子在文法與介系詞使用上「完全正確」？",
+      "options": [
+        "It's nice for you to help me carry these heavy boxes.",
+        "It's kind of you to help me carry these heavy boxes.",
+        "It's convenient of people to buy train tickets online.",
+        "You are impossible to finish the work in five minutes."
+      ],
+      "answerIndex": 1,
+      "hint1": "檢查 nice / kind（人的特質）與 convenient / impossible（形容事情）的搭配規則。",
+      "hint2": "形容「人的特質」用 of + 人；convenient 用 for + 人；impossible 不能直接用人當主詞。",
+      "explanation": "答案為 It's kind of you to help me carry these heavy boxes.。kind / nice 表人的特質須用 of；convenient 表事情須用 for；impossible 不能直接修飾人。（講義 P.33–34）"
+    },
+    {
+      "id": 29,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【對話閱讀】\nLisa: Hey, Frank! Did you finish __(29)__ your English report?\nFrank: Not yet. I'm busy __(30)__ for the science test tomorrow. Wait—I forgot __(31)__ my mom that I'll go home late today!\nLisa: Hurry up and call her now!",
+      "question": "空格 (29) 應填入下列哪一個選項，配合前面的動詞 finish？",
+      "options": [
+        "writing",
+        "to write",
+        "write",
+        "wrote"
+      ],
+      "answerIndex": 0,
+      "hint1": "finish（結束、完成）屬於必須接動名詞的動詞。",
+      "hint2": "finish + V-ing 表示「完成做某事」。",
+      "explanation": "答案為 writing。finish 後面須接動名詞（V-ing）作受詞，故選 writing。（講義 P.31）"
+    },
+    {
+      "id": 30,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【對話閱讀】\nLisa: Hey, Frank! Did you finish __(29)__ your English report?\nFrank: Not yet. I'm busy __(30)__ for the science test tomorrow. Wait—I forgot __(31)__ my mom that I'll go home late today!\nLisa: Hurry up and call her now!",
+      "question": "空格 (30) 配合片語「be busy」，應該填入哪一個選項？",
+      "options": [
+        "studying",
+        "to study",
+        "study",
+        "studied"
+      ],
+      "answerIndex": 0,
+      "hint1": "複習講義 P.31「be busy...（忙於……）」的後接動詞型態。",
+      "hint2": "be busy 後面接 V-ing。",
+      "explanation": "答案為 studying。be busy + V-ing 表示「忙於做某事」，故選 studying。（講義 P.31）"
+    },
+    {
+      "id": 31,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【對話閱讀】\nLisa: Hey, Frank! Did you finish __(29)__ your English report?\nFrank: Not yet. I'm busy __(30)__ for the science test tomorrow. Wait—I forgot __(31)__ my mom that I'll go home late today!\nLisa: Hurry up and call her now!",
+      "question": "從 Lisa 回答「Hurry up and call her now!（趕快打電話給她！）」可知 Frank 還沒告訴媽媽，因此空格 (31) 應填入何者？",
+      "options": [
+        "to tell",
+        "telling",
+        "tell",
+        "told"
+      ],
+      "answerIndex": 0,
+      "hint1": "Frank 還沒打電話給媽媽，所以這件事是「尚未做」。",
+      "hint2": "「忘了要去做（未做）」用 forget + to V。",
+      "explanation": "答案為 to tell。由下文叫他趕快打電話可知還沒告知媽媽，故用 forget + to V（忘了去做）。（講義 P.32）"
+    },
+    {
+      "id": 32,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【生活短文】\nGino wants to be healthy, so he tries __(32)__ every day. Today, after running for thirty minutes, he felt tired and stopped __(33)__ on a bench in the park. Then he saw a cute dog. He couldn't help __(34)__ with the dog for ten minutes!",
+      "question": "空格 (32) 應填入哪一個選項，最符合「嘗試用每天慢跑的方式來變健康」？",
+      "options": [
+        "going jogging",
+        "go jogging",
+        "went jogging",
+        "to going jogging"
+      ],
+      "answerIndex": 0,
+      "hint1": "複習講義 P.32 例句：Gino tries going jogging every day. He wants to be healthy by doing so.。",
+      "hint2": "try + V-ing 表示「嘗試用某種方式來達成目的」，且 go jogging 的動詞變化在 go。",
+      "explanation": "答案為 going jogging。try + V-ing 表示嘗試某種方式來達成目的（慢跑健身），故選 going jogging。（講義 P.32）"
+    },
+    {
+      "id": 33,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【生活短文】\nGino wants to be healthy, so he tries __(32)__ every day. Today, after running for thirty minutes, he felt tired and stopped __(33)__ on a bench in the park. Then he saw a cute dog. He couldn't help __(34)__ with the dog for ten minutes!",
+      "question": "Gino 跑了三十分鐘覺得累了，所以「停下來（跑步這件事）去坐在長椅上休息」，空格 (33) 應選何者？",
+      "options": [
+        "to rest",
+        "resting",
+        "rest",
+        "rested"
+      ],
+      "answerIndex": 0,
+      "hint1": "「停下來去做另一件事（休息）」與「停止休息」意思完全不同。",
+      "hint2": "stop + to V 表示停下原本的動作去做另一件事。",
+      "explanation": "答案為 to rest。Gino 停下跑步去做「休息」這件事，應使用 stop + to V。（講義 P.32）"
+    },
+    {
+      "id": 34,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【生活短文】\nGino wants to be healthy, so he tries __(32)__ every day. Today, after running for thirty minutes, he felt tired and stopped __(33)__ on a bench in the park. Then he saw a cute dog. He couldn't help __(34)__ with the dog for ten minutes!",
+      "question": "空格 (34) 配合片語「couldn't help（忍不住）」，應填入哪一個選項？",
+      "options": [
+        "playing",
+        "to play",
+        "play",
+        "played"
+      ],
+      "answerIndex": 0,
+      "hint1": "檢查講義 P.31「需接動名詞（V-ing）作受詞的動詞或片語」表格。",
+      "hint2": "can't help（忍不住）後面一律接 V-ing。",
+      "explanation": "答案為 playing。can't help + V-ing 表示「忍不住做某事」，故選 playing。（講義 P.31）"
+    },
+    {
+      "id": 35,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【改寫與主詞判斷】\n(A) Taking the metro is convenient.\n(B) Making a cake is easy for Mom.\n(C) Drinking enough water and getting enough sleep are important for students.",
+      "question": "若將 (A) 句「Taking the metro is convenient.」用虛主詞 It 改寫，下列何者正確？",
+      "options": [
+        "It is convenient to take the metro.",
+        "It is convenient taking the metro.",
+        "It is convenient take the metro.",
+        "It convenient is to take the metro."
+      ],
+      "answerIndex": 0,
+      "hint1": "It 虛主詞的標準句型為「It is + 形容詞 + to V」。",
+      "hint2": "把 Taking the metro 移到句尾，改成不定詞 to take the metro。",
+      "explanation": "答案為 It is convenient to take the metro.。虛主詞句型為「It is + 形容詞 + to V」。（講義 P.33–34）"
+    },
+    {
+      "id": 36,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【改寫與主詞判斷】\n(A) Taking the metro is convenient.\n(B) Making a cake is easy for Mom.\n(C) Drinking enough water and getting enough sleep are important for students.",
+      "question": "若將 (B) 句「Making a cake is easy for Mom.」改寫為虛主詞句型，下列何者正確？",
+      "options": [
+        "It is easy for Mom to make a cake.",
+        "It is easy of Mom to make a cake.",
+        "Mom is easy to make a cake.",
+        "It is easy for Mom making a cake."
+      ],
+      "answerIndex": 0,
+      "hint1": "easy 用來修飾「做蛋糕這件事」，而不是形容人的個性特質。",
+      "hint2": "無法直接修飾人的形容詞，在虛主詞句型中須搭配「for + 人 + to V」。",
+      "explanation": "答案為 It is easy for Mom to make a cake.。easy 屬形容事件的形容詞，須用「for Mom to make a cake」，不可用 of 或以 Mom 當主詞。（講義 P.33–34）"
+    },
+    {
+      "id": 37,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【改寫與主詞判斷】\n(A) Taking the metro is convenient.\n(B) Making a cake is easy for Mom.\n(C) Drinking enough water and getting enough sleep are important for students.",
+      "question": "為什麼 (C) 句中的 be 動詞要用複數的 are，而不是單數的 is？",
+      "options": [
+        "因為主詞由兩個動名詞片語組成，視為複數",
+        "因為句尾有複數名詞 students",
+        "因為 important 只能搭配複數 be 動詞",
+        "因為動名詞當主詞時一律都用複數動詞"
+      ],
+      "answerIndex": 0,
+      "hint1": "比較「Drinking enough water ______ important.」與「Drinking enough water and getting enough sleep ______ important.」。",
+      "hint2": "兩個（含）以上的動名詞用 and 連接當主詞，代表兩件不同的事。",
+      "explanation": "答案為「因為主詞由兩個動名詞片語組成，視為複數」。單一動名詞當主詞用單數動詞；兩個以上動名詞組成主詞則視為複數，搭配複數動詞。（講義 P.33）"
+    },
+    {
+      "id": 38,
+      "questionType": "group",
+      "type": "素養",
+      "passage": "【閱讀理解與文法】\nLast Sunday, Kelly decided __(38)__ a working holiday in Australia next summer. She knows __(39)__ a new language well is not easy, so she plans to practice speaking English every day. Her friend Eric gave her some useful tips. Kelly smiled and said, \"It's very nice __(40)__ you to help me!\"",
+      "question": "空格 (38) 配合動詞 decided，應該填入下列哪一個選項？",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "took"
+      ],
+      "answerIndex": 0,
+      "hint1": "decide（決定）在講義 P.30 被歸類為哪一類動詞？",
+      "hint2": "decide 後面接不定詞（to V）作受詞。",
+      "explanation": "答案為 to take。decide 須接不定詞（to V）作受詞，表示「決定去做某事」。（講義 P.30）"
+    },
+    {
+      "id": 39,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【閱讀理解與文法】\nLast Sunday, Kelly decided __(38)__ a working holiday in Australia next summer. She knows __(39)__ a new language well is not easy, so she plans to practice speaking English every day. Her friend Eric gave her some useful tips. Kelly smiled and said, \"It's very nice __(40)__ you to help me!\"",
+      "question": "在「She knows ______ a new language well is not easy」中，空格 (39) 當作該子句的主詞，應填入何者？",
+      "options": [
+        "learning",
+        "learn",
+        "learned",
+        "learns"
+      ],
+      "answerIndex": 0,
+      "hint1": "knows 後面省略了 that，引導出一個名詞子句「______ a new language well is not easy」。",
+      "hint2": "子句動詞是 is，代表「學好一個新語言這件事」當主詞，須使用動名詞。",
+      "explanation": "答案為 learning。動名詞片語「learning a new language well」作為子句主詞，搭配單數 be 動詞 is。（講義 P.33、P.35）"
+    },
+    {
+      "id": 40,
+      "questionType": "group",
+      "type": "應用",
+      "passage": "【閱讀理解與文法】\nLast Sunday, Kelly decided __(38)__ a working holiday in Australia next summer. She knows __(39)__ a new language well is not easy, so she plans to practice speaking English every day. Her friend Eric gave her some useful tips. Kelly smiled and said, \"It's very nice __(40)__ you to help me!\"",
+      "question": "空格 (40) 前面的形容詞是 nice，表示「人的友善特質」，應填入哪一個介系詞？",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "at"
+      ],
+      "answerIndex": 0,
+      "hint1": "檢查講義 P.34 重點說明第 3 點的例句：It's nice ______ you to help me.。",
+      "hint2": "kind、nice、polite 等表達「人的特質」的形容詞，須搭配 of。",
+      "explanation": "答案為 of。nice 用於表達人的特質，句型為「It's nice of you to help me.」。（講義 P.34）"
+    }
+  ]
+}
